@@ -1,0 +1,603 @@
+test_default_does_not_match_docker_links (test_core.RC2.test_default_does_not_match_docker_links) ... ok
+test_dhcp_noop (test_core.RC2.test_dhcp_noop) ... ----------------------------------------------------------------
+IPv4 CONFIGURATION
+----------------------------------------------------------------
+
+Mode                  : dhcp
+1. Static IPv4
+2. DHCP
+3. DNS settings
+0. Exit
+Already configured.
+ok
+test_disconnected_link_does_not_require_address (test_core.RC2.test_disconnected_link_does_not_require_address) ... ok
+test_docker_conflicts_no_apt (test_core.RC2.test_docker_conflicts_no_apt) ... ----------------------------------------------------------------
+DOCKER CE INSTALL
+ok
+test_docker_remove_plan_blocks_extras (test_core.RC2.test_docker_remove_plan_blocks_extras) ... ok
+test_docker_repo_scoped_key (test_core.RC2.test_docker_repo_scoped_key) ... ok
+test_docker_uninstall_decline (test_core.RC2.test_docker_uninstall_decline) ... ----------------------------------------------------------------
+----------------------------------------------------------------
+DOCKER UNINSTALL
+----------------------------------------------------------------
+1. Remove packages, KEEP ALL DATA (default)
+2. Remove packages AND standard Docker/containerd data
+0. Exit
+ok
+test_docker_uninstall_default_preserves (test_core.RC2.test_docker_uninstall_default_preserves) ... ----------------------------------------------------------------
+DOCKER UNINSTALL
+----------------------------------------------------------------
+1. Remove packages, KEEP ALL DATA (default)
+2. Remove packages AND standard Docker/containerd data
+0. Exit
+[OK] Docker packages removed. Data retained.
+Docker firewall rules may remain until reboot; reboot when convenient.
+ok
+test_filter_does_not_flush_docker (test_core.RC2.test_filter_does_not_flush_docker) ... ok
+test_firstboot_generator (test_core.RC2.test_firstboot_generator) ... ok
+test_ipv4_new_profile_one_confirmation (test_core.RC2.test_ipv4_new_profile_one_confirmation) ... ----------------------------------------------------------------
+IPv4 CONFIGURATION
+----------------------------------------------------------------
+
+Mode                  : static
+1. Static IPv4
+2. DHCP
+3. DNS settings
+0. Exit
+{
+  "mode": "dhcp"
+}
+
+Network change may disconnect SSH; keep console access.
+ok
+test_menu_commands_present (test_core.RC2.test_menu_commands_present) ... ok
+test_password_uses_passwd_interactive (test_core.RC2.test_password_uses_passwd_interactive) ... ----------------------------------------------------------------
+PASSWORD SETTINGS
+----------------------------------------------------------------
+[OK] Password changed.
+ok
+test_static_address_and_gateway_verification (test_core.RC2.test_static_address_and_gateway_verification) ... ok
+test_dns (test_core.Templates.test_dns) ... ok
+test_firewall_defaults (test_core.Templates.test_firewall_defaults) ... ok
+test_firewall_normalize (test_core.Templates.test_firewall_normalize) ... ok
+test_initial_network (test_core.Templates.test_initial_network) ... ok
+test_ipv6_auto (test_core.Templates.test_ipv6_auto) ... ok
+test_ipv6_toggle_preserves_profile (test_core.Templates.test_ipv6_toggle_preserves_profile) ... ok
+test_ssh_modes (test_core.Templates.test_ssh_modes) ... ok
+test_static_v4_and_v6 (test_core.Templates.test_static_v4_and_v6) ... ok
+test_templates_match (test_core.Templates.test_templates_match) ... ok
+test_application_failure_rolls_back (test_core.Transactions.test_application_failure_rolls_back) ... Previous configuration restored.
+ok
+test_immediate_commit (test_core.Transactions.test_immediate_commit) ... [OK] Configuration saved.
+ok
+test_precheck_failure_creates_no_backup (test_core.Transactions.test_precheck_failure_creates_no_backup) ... ok
+test_reject_host_changes (test_core.Transactions.test_reject_host_changes) ... ok
+test_restore_with_number_and_one_confirmation (test_core.Transactions.test_restore_with_number_and_one_confirmation) ... ----------------------------------------------------------------
+CONFIGURATION RESTORE
+----------------------------------------------------------------
+ 1. 20261206 09:20:06 UTC | language | confirmed
+file. External archive / Внешний архив
+0. Exit / Выход
+Network/SSH restore may disconnect you. Use the local console.
+[OK] Configuration restored.
+ok
+test_rollback_failure_keeps_recovery_snapshot (test_core.Transactions.test_rollback_failure_keeps_recovery_snapshot) ... ok
+test_snapshot_restore (test_core.Transactions.test_snapshot_restore) ... ok
+test_bad_state (test_core.Validation.test_bad_state) ... ok
+test_dns (test_core.Validation.test_dns) ... ok
+test_interface (test_core.Validation.test_interface) ... ok
+test_invalid_gateway (test_core.Validation.test_invalid_gateway) ... ok
+test_invalid_mask (test_core.Validation.test_invalid_mask) ... ok
+test_ipv6_linklocal_gateway (test_core.Validation.test_ipv6_linklocal_gateway) ... ok
+test_ipv6_scoped_rejected (test_core.Validation.test_ipv6_scoped_rejected) ... ok
+test_missing_cidr (test_core.Validation.test_missing_cidr) ... ok
+test_network_address (test_core.Validation.test_network_address) ... ok
+test_offlink (test_core.Validation.test_offlink) ... ok
+test_ports (test_core.Validation.test_ports) ... ok
+test_transaction_id (test_core.Validation.test_transaction_id) ... ok
+test_v4_31 (test_core.Validation.test_v4_31) ... ok
+test_v4_broadcast (test_core.Validation.test_v4_broadcast) ... ok
+test_v4_valid (test_core.Validation.test_v4_valid) ... ok
+test_wrong_version (test_core.Validation.test_wrong_version) ... ok
+test_dhcp_does_not_replace_hostname (test_dhcp_hostname.DHCPHostname.test_dhcp_does_not_replace_hostname) ... ok
+test_auto (test_display_logs.DisplayTests.test_auto) ... ok
+test_forwarding (test_display_logs.DisplayTests.test_forwarding) ... ok
+test_fw_view_sections (test_display_logs.DisplayTests.test_fw_view_sections) ... ok
+test_profile (test_display_logs.DisplayTests.test_profile) ... ok
+test_rules (test_display_logs.DisplayTests.test_rules) ... ok
+test_systemd_environment (test_display_logs.DisplayTests.test_systemd_environment) ... ok
+test_bounds (test_display_logs.JournalTests.test_bounds) ... ok
+test_cancel (test_display_logs.JournalTests.test_cancel) ... ok
+test_save_10 (test_display_logs.JournalTests.test_save_10) ... ok
+test_vacuum_10 (test_display_logs.JournalTests.test_vacuum_10) ... ok
+test_account_validation (test_rc3.RC3.test_account_validation) ... ok
+test_apt_simulation_decline (test_rc3.RC3.test_apt_simulation_decline) ... ok
+test_existing_membership_noop (test_rc3.RC3.test_existing_membership_noop) ... plan
+Already configured.
+ok
+test_forward_policy_is_separate (test_rc3.RC3.test_forward_policy_is_separate) ... ok
+test_forwarding_changes_only_selected_family (test_rc3.RC3.test_forwarding_changes_only_selected_family) ... ok
+test_fw_rule_validation (test_rc3.RC3.test_fw_rule_validation) ... ok
+test_group_creation_rollback (test_rc3.RC3.test_group_creation_rollback) ... Group does not exist. Create it and add user?
+ok
+test_invalid_routes (test_rc3.RC3.test_invalid_routes) ... ok
+test_ipv6_route_respects_disable (test_rc3.RC3.test_ipv6_route_respects_disable) ... ok
+test_missing_group_creates_only_after_y (test_rc3.RC3.test_missing_group_creates_only_after_y) ... Group does not exist. Create it and add user?
+[OK] Re-login to apply group membership.
+ok
+test_missing_group_decline (test_rc3.RC3.test_missing_group_decline) ... Group does not exist. Create it and add user?
+ok
+test_missing_special_group (test_rc3.RC3.test_missing_special_group) ... ok
+test_primary_group_protected (test_rc3.RC3.test_primary_group_protected) ... ok
+test_route_rendering (test_rc3.RC3.test_route_rendering) ... ok
+test_route_runtime_verified (test_rc3.RC3.test_route_runtime_verified) ... ok
+test_rule_normalization (test_rc3.RC3.test_rule_normalization) ... ok
+test_scoped_firewall_rule (test_rc3.RC3.test_scoped_firewall_rule) ... ok
+test_sequential_menu (test_rc3.RC3.test_sequential_menu) ... ok
+test_service_name_injection_rejected (test_rc3.RC3.test_service_name_injection_rejected) ... ok
+test_ssh_root_alias (test_rc3.RC3.test_ssh_root_alias) ... ok
+test_apply_all (test_rc6.Archives.test_apply_all) ... Only trusted backups. Disk UUIDs/fstab, swap files, user accounts, passwords, SSH keys and Docker data are not restored.
+1. apt (1 files)
+2. journal (1 files)
+  apt: /tmp/rc8-tests/tmpl9xv0e5q/a
+  journal: /tmp/rc8-tests/tmpl9xv0e5q/b
+Network/SSH restore may disconnect you. Use the local console.
+[OK] Configuration restored.
+ok
+test_decline (test_rc6.Archives.test_decline) ... Only trusted backups. Disk UUIDs/fstab, swap files, user accounts, passwords, SSH keys and Docker data are not restored.
+1. apt (1 files)
+2. journal (1 files)
+  apt: /tmp/rc8-tests/tmp5kaqkqnq/a
+  journal: /tmp/rc8-tests/tmp5kaqkqnq/b
+Network/SSH restore may disconnect you. Use the local console.
+ok
+test_export_then_restore_visible (test_rc6.Archives.test_export_then_restore_visible) ... ----------------------------------------------------------------
+CONFIGURATION EXPORT
+----------------------------------------------------------------
+Root-only archive; may contain private configuration. Not a full system or Docker backup.
+ok
+test_manual_menu_discovers_archive (test_rc6.Archives.test_manual_menu_discovers_archive) ... /tmp/rc8-tests/tmpi25nsoam/deb-mag-config-20261206-092006Z-651734.tar.gz
+----------------------------------------------------------------
+CONFIGURATION RESTORE
+ok
+test_plan_firewall_pair (test_rc6.Archives.test_plan_firewall_pair) ... ok
+test_plan_hostname_and_skip_fstab (test_rc6.Archives.test_plan_hostname_and_skip_fstab) ... ok
+test_plan_network (test_rc6.Archives.test_plan_network) ... ok
+test_read_legacy (test_rc6.Archives.test_read_legacy) ... ok
+test_reject_absolute (test_rc6.Archives.test_reject_absolute) ... ok
+test_reject_duplicate (test_rc6.Archives.test_reject_duplicate) ... ok
+test_reject_public_permissions (test_rc6.Archives.test_reject_public_permissions) ... ok
+test_reject_symlink (test_rc6.Archives.test_reject_symlink) ... ok
+test_reject_traversal (test_rc6.Archives.test_reject_traversal) ... ok
+test_reject_truncated_gzip (test_rc6.Archives.test_reject_truncated_gzip) ... ok
+test_rollback_all (test_rc6.Archives.test_rollback_all) ... ----------------------------------------------------------------
+ 1. deb-mag-config-test.tar.gz | manual archive
+file. External archive / Внешний архив
+0. Exit / Выход
+Only trusted backups. Disk UUIDs/fstab, swap files, user accounts, passwords, SSH keys and Docker data are not restored.
+1. apt (1 files)
+2. journal (1 files)
+  apt: /tmp/rc8-tests/tmphj7bc9oh/a
+  journal: /tmp/rc8-tests/tmphj7bc9oh/b
+Network/SSH restore may disconnect you. Use the local console.
+ok
+test_bios_menu (test_rc6.Boot.test_bios_menu) ... ok
+test_boot_checksum_updates (test_rc6.Boot.test_boot_checksum_updates) ... ok
+test_builder_exec_tmp (test_rc6.Boot.test_builder_exec_tmp) ... ok
+test_force_uefi (test_rc6.Boot.test_force_uefi) ... ok
+test_password_timeout (test_rc6.Boot.test_password_timeout) ... ok
+test_uefi_menu (test_rc6.Boot.test_uefi_menu) ... ok
+test_both_boot_paths_disable_bterm (test_rc7.VT.test_both_boot_paths_disable_bterm) ... ok
+test_builder_protects_packages (test_rc7.VT.test_builder_protects_packages) ... ok
+test_console_mapping (test_rc7.VT.test_console_mapping) ... ok
+test_crc_archive (test_rc7.VT.test_crc_archive) ... ok
+test_gzip_roundtrip (test_rc7.VT.test_gzip_roundtrip) ... Installer VT patch: etc/inittab, usr/sbin/reopen-console
+initrd.gz: 363 -> 597 bytes (gzip level 9)
+ok
+test_install_login_timeout (test_rc7.VT.test_install_login_timeout) ... ok
+test_patch_preserves_records (test_rc7.VT.test_patch_preserves_records) ... ok
+test_reject_duplicate_inittab (test_rc7.VT.test_reject_duplicate_inittab) ... ok
+test_reject_occupied_tty1 (test_rc7.VT.test_reject_occupied_tty1) ... ok
+test_reject_truncated (test_rc7.VT.test_reject_truncated) ... ok
+test_reject_unknown_layout (test_rc7.VT.test_reject_unknown_layout) ... ok
+test_cd_failure_stops (test_rc8.APT.test_cd_failure_stops) ... ok
+test_cd_refresh (test_rc8.APT.test_cd_refresh) ... ok
+test_dependency_failure_stops (test_rc8.APT.test_dependency_failure_stops) ... ok
+test_network_path_unchanged (test_rc8.APT.test_network_path_unchanged) ... ok
+test_preserve_upstream_network_function (test_rc8.APT.test_preserve_upstream_network_function) ... ok
+test_reject_unexpected_function (test_rc8.APT.test_reject_unexpected_function) ... ok
+test_microcode_paths (test_rc8.Contract.test_microcode_paths) ... ok
+test_no_kernel_or_initrd_repack (test_rc8.Contract.test_no_kernel_or_initrd_repack) ... ok
+test_no_untrusted_apt (test_rc8.Contract.test_no_untrusted_apt) ... ok
+test_clone_and_exact_removal (test_rc8.Migration.test_clone_and_exact_removal) ... REPLACE linux-image-6.12.117+deb13-amd64 -> linux-image-6.12.118+deb13-amd64: pool/main/l/linux/linux-image-6.12.117+deb13-amd64_6.12.117-1_amd64.deb => pool/main/l/linux/linux-image-6.12.118+deb13-amd64_6.12.118-1_amd64.deb
+REPLACE linux-image-amd64 -> linux-image-amd64: pool/main/l/linux/linux-image-amd64_6.12.117-1_amd64.deb => pool/main/l/linux/linux-image-amd64_6.12.118-1_amd64.deb
+REPLACE linux-headers-6.12.117+deb13-amd64 -> linux-headers-6.12.118+deb13-amd64: pool/main/l/linux/linux-headers-6.12.117+deb13-amd64_6.12.117-1_amd64.deb => pool/main/l/linux/linux-headers-6.12.118+deb13-amd64_6.12.118-1_amd64.deb
+REPLACE linux-headers-6.12.117+deb13-common -> linux-headers-6.12.118+deb13-common: pool/main/l/linux/linux-headers-6.12.117+deb13-common_6.12.117-1_amd64.deb => pool/main/l/linux/linux-headers-6.12.118+deb13-common_6.12.118-1_amd64.deb
+REPLACE linux-headers-amd64 -> linux-headers-amd64: pool/main/l/linux/linux-headers-amd64_6.12.117-1_amd64.deb => pool/main/l/linux/linux-headers-amd64_6.12.118-1_amd64.deb
+REPLACE linux-kbuild-6.12.117+deb13 -> linux-kbuild-6.12.118+deb13: pool/main/l/linux/linux-kbuild-6.12.117+deb13_6.12.117-1_amd64.deb => pool/main/l/linux/linux-kbuild-6.12.118+deb13_6.12.118-1_amd64.deb
+ok
+test_reject_corrupt_source_package (test_rc8.Migration.test_reject_corrupt_source_package) ... ok
+test_reject_inconsistent_formats (test_rc8.Migration.test_reject_inconsistent_formats) ... ok
+test_reject_missing_new_record (test_rc8.Migration.test_reject_missing_new_record) ... ok
+test_reject_old_dependencies (test_rc8.Migration.test_reject_old_dependencies) ... REPLACE linux-image-6.12.117+deb13-amd64 -> linux-image-6.12.118+deb13-amd64: pool/main/l/linux/linux-image-6.12.117+deb13-amd64_6.12.117-1_amd64.deb => pool/main/l/linux/linux-image-6.12.118+deb13-amd64_6.12.118-1_amd64.deb
+REPLACE linux-image-amd64 -> linux-image-amd64: pool/main/l/linux/linux-image-amd64_6.12.117-1_amd64.deb => pool/main/l/linux/linux-image-amd64_6.12.118-1_amd64.deb
+REPLACE linux-headers-6.12.117+deb13-amd64 -> linux-headers-6.12.118+deb13-amd64: pool/main/l/linux/linux-headers-6.12.117+deb13-amd64_6.12.117-1_amd64.deb => pool/main/l/linux/linux-headers-6.12.118+deb13-amd64_6.12.118-1_amd64.deb
+REPLACE linux-headers-6.12.117+deb13-common -> linux-headers-6.12.118+deb13-common: pool/main/l/linux/linux-headers-6.12.117+deb13-common_6.12.117-1_amd64.deb => pool/main/l/linux/linux-headers-6.12.118+deb13-common_6.12.118-1_amd64.deb
+REPLACE linux-headers-amd64 -> linux-headers-amd64: pool/main/l/linux/linux-headers-amd64_6.12.117-1_amd64.deb => pool/main/l/linux/linux-headers-amd64_6.12.118-1_amd64.deb
+REPLACE linux-kbuild-6.12.117+deb13 -> linux-kbuild-6.12.118+deb13: pool/main/l/linux/linux-kbuild-6.12.117+deb13_6.12.117-1_amd64.deb => pool/main/l/linux/linux-kbuild-6.12.118+deb13_6.12.118-1_amd64.deb
+ok
+test_reject_path_escape (test_rc8.Migration.test_reject_path_escape) ... ok
+test_reject_real_release_mismatch (test_rc8.Migration.test_reject_real_release_mismatch) ... ok
+test_release_after_migration (test_rc8.Migration.test_release_after_migration) ... REPLACE linux-image-6.12.117+deb13-amd64 -> linux-image-6.12.118+deb13-amd64: pool/main/l/linux/linux-image-6.12.117+deb13-amd64_6.12.117-1_amd64.deb => pool/main/l/linux/linux-image-6.12.118+deb13-amd64_6.12.118-1_amd64.deb
+REPLACE linux-image-amd64 -> linux-image-amd64: pool/main/l/linux/linux-image-amd64_6.12.117-1_amd64.deb => pool/main/l/linux/linux-image-amd64_6.12.118-1_amd64.deb
+REPLACE linux-headers-6.12.117+deb13-amd64 -> linux-headers-6.12.118+deb13-amd64: pool/main/l/linux/linux-headers-6.12.117+deb13-amd64_6.12.117-1_amd64.deb => pool/main/l/linux/linux-headers-6.12.118+deb13-amd64_6.12.118-1_amd64.deb
+REPLACE linux-headers-6.12.117+deb13-common -> linux-headers-6.12.118+deb13-common: pool/main/l/linux/linux-headers-6.12.117+deb13-common_6.12.117-1_amd64.deb => pool/main/l/linux/linux-headers-6.12.118+deb13-common_6.12.118-1_amd64.deb
+REPLACE linux-headers-amd64 -> linux-headers-amd64: pool/main/l/linux/linux-headers-amd64_6.12.117-1_amd64.deb => pool/main/l/linux/linux-headers-amd64_6.12.118-1_amd64.deb
+REPLACE linux-kbuild-6.12.117+deb13 -> linux-kbuild-6.12.118+deb13: pool/main/l/linux/linux-kbuild-6.12.117+deb13_6.12.117-1_amd64.deb => pool/main/l/linux/linux-kbuild-6.12.118+deb13_6.12.118-1_amd64.deb
+Release verification: 12 hashes OK; 8 virtual uncompressed hashes; 8 updated
+Release verification: 12 hashes OK; 8 virtual uncompressed hashes; 0 updated
+CD package records verified: 8
+ok
+test_virtual_uncompressed_release (test_rc8.Migration.test_virtual_uncompressed_release) ... Release verification: 12 hashes OK; 8 virtual uncompressed hashes; 0 updated
+ok
+test_bios_blank (test_reinstall.Reinstall.test_bios_blank) ... ok
+test_bios_existing_marker (test_reinstall.Reinstall.test_bios_existing_marker) ... ok
+test_builder_maps_and_hashes (test_reinstall.Reinstall.test_builder_maps_and_hashes) ... ok
+test_large_bios (test_reinstall.Reinstall.test_large_bios) ... ok
+test_large_uefi (test_reinstall.Reinstall.test_large_uefi) ... ok
+test_no_disk (test_reinstall.Reinstall.test_no_disk) ... ok
+test_nonblock (test_reinstall.Reinstall.test_nonblock) ... ok
+test_preseed_confirmations (test_reinstall.Reinstall.test_preseed_confirmations) ... ok
+test_small (test_reinstall.Reinstall.test_small) ... ok
+test_two_disks (test_reinstall.Reinstall.test_two_disks) ... ok
+test_uefi_blank (test_reinstall.Reinstall.test_uefi_blank) ... ok
+test_uefi_existing_marker (test_reinstall.Reinstall.test_uefi_existing_marker) ... ok
+test_unsupported (test_reinstall.Reinstall.test_unsupported) ... ok
+test_custom_cmdline (test_release.Containerd.test_custom_cmdline) ... ok
+test_custom_root (test_release.Containerd.test_custom_root) ... ok
+test_custom_socket (test_release.Containerd.test_custom_socket) ... ok
+test_legacy_versions (test_release.Containerd.test_legacy_versions) ... ok
+test_other_namespace (test_release.Containerd.test_other_namespace) ... ok
+test_unknown_version (test_release.Containerd.test_unknown_version) ... ok
+test_v4 (test_release.Containerd.test_v4) ... ok
+test_v4_var_run_alias (test_release.Containerd.test_v4_var_run_alias) ... ok
+test_exact_release_core (test_release.Release.test_exact_release_core) ... ok
+test_grub_config (test_release.Release.test_grub_config) ... ok
+test_password_alphabet (test_release.Release.test_password_alphabet) ... ok
+test_release_version (test_release.Release.test_release_version) ... ok
+test_sources (test_release.Release.test_sources) ... ok
+test_auth_only_does_not_change_firewall (test_ssh_firewall.SSHTests.test_auth_only_does_not_change_firewall) ... ok
+test_declined_no_changes (test_ssh_firewall.SSHTests.test_declined_no_changes) ... ok
+test_invalid_port (test_ssh_firewall.SSHTests.test_invalid_port) ... ok
+test_listener_failure_rollback (test_ssh_firewall.SSHTests.test_listener_failure_rollback) ... ok
+test_manual_restore (test_ssh_firewall.SSHTests.test_manual_restore) ... ok
+test_partial_final_failure_rollback (test_ssh_firewall.SSHTests.test_partial_final_failure_rollback) ... ok
+test_profile_preserves_scoped_and_udp (test_ssh_firewall.SSHTests.test_profile_preserves_scoped_and_udp) ... ok
+test_roundtrip (test_ssh_firewall.SSHTests.test_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 161 tests in 8.261s
+
+OK
+{'Port': '52526', 'PermitRootLogin': 'yes', 'PasswordAuthentication': 'yes', 'PubkeyAuthentication': 'yes', 'AuthenticationMethods': 'any'}
+{
+  "firewall_before": {
+    "tcp": [
+      80,
+      443,
+      52526
+    ],
+    "udp": [
+      59210
+    ],
+    "rules": [
+      {
+        "protocol": "tcp",
+        "port": "52526",
+        "family": 4,
+        "source": "192.168.254.0/24",
+        "interface": "ens18"
+      }
+    ],
+    "forward_policy": "ACCEPT"
+  },
+  "firewall_after": {
+    "tcp": [
+      22,
+      80,
+      443
+    ],
+    "udp": [
+      59210
+    ],
+    "rules": [
+      {
+        "protocol": "tcp",
+        "port": "52526",
+        "family": 4,
+        "source": "192.168.254.0/24",
+        "interface": "ens18"
+      }
+    ],
+    "forward_policy": "ACCEPT"
+  }
+}
+
+{'Port': '22', 'PermitRootLogin': 'yes', 'PasswordAuthentication': 'yes', 'PubkeyAuthentication': 'no', 'AuthenticationMethods': 'any'}
+{
+  "firewall_before": {
+    "tcp": [
+      80,
+      443,
+      52526
+    ],
+    "udp": [
+      59210
+    ],
+    "rules": [
+      {
+        "protocol": "tcp",
+        "port": "52526",
+        "family": 4,
+        "source": "192.168.254.0/24",
+        "interface": "ens18"
+      }
+    ],
+    "forward_policy": "ACCEPT"
+  },
+  "firewall_after": {
+    "tcp": [
+      22,
+      80,
+      443
+    ],
+    "udp": [
+      59210
+    ],
+    "rules": [
+      {
+        "protocol": "tcp",
+        "port": "52526",
+        "family": 4,
+        "source": "192.168.254.0/24",
+        "interface": "ens18"
+      }
+    ],
+    "forward_policy": "ACCEPT"
+  }
+}
+
+{'Port': '22', 'PermitRootLogin': 'yes', 'PasswordAuthentication': 'yes', 'PubkeyAuthentication': 'no', 'AuthenticationMethods': 'any'}
+{
+  "firewall_before": {
+    "tcp": [
+      80,
+      443,
+      52526
+    ],
+    "udp": [
+      59210
+    ],
+    "rules": [
+      {
+        "protocol": "tcp",
+        "port": "52526",
+        "family": 4,
+        "source": "192.168.254.0/24",
+        "interface": "ens18"
+      }
+    ],
+    "forward_policy": "ACCEPT"
+  },
+  "firewall_after": {
+    "tcp": [
+      22,
+      80,
+      443
+    ],
+    "udp": [
+      59210
+    ],
+    "rules": [
+      {
+        "protocol": "tcp",
+        "port": "52526",
+        "family": 4,
+        "source": "192.168.254.0/24",
+        "interface": "ens18"
+      }
+    ],
+    "forward_policy": "ACCEPT"
+  }
+}
+
+{'Port': '22', 'PermitRootLogin': 'yes', 'PasswordAuthentication': 'yes', 'PubkeyAuthentication': 'no', 'AuthenticationMethods': 'any'}
+----------------------------------------------------------------
+----------------------------------------------------------------
+ 1. 20261206 09:20:06 UTC | ssh-firewall | confirmed
+file. External archive / Внешний архив
+0. Exit / Выход
+{
+  "firewall_before": {
+    "tcp": [
+      80,
+      443,
+      52526
+    ],
+    "udp": [
+      59210
+    ],
+    "rules": [
+      {
+        "protocol": "tcp",
+        "port": "52526",
+        "family": 4,
+        "source": "192.168.254.0/24",
+        "interface": "ens18"
+      }
+    ],
+    "forward_policy": "ACCEPT"
+  },
+  "firewall_after": {
+    "tcp": [
+      22,
+      80,
+      443
+    ],
+    "udp": [
+      59210
+    ],
+    "rules": [
+      {
+        "protocol": "tcp",
+        "port": "52526",
+        "family": 4,
+        "source": "192.168.254.0/24",
+        "interface": "ens18"
+      }
+    ],
+    "forward_policy": "ACCEPT"
+  }
+}
+
+{'Port': '22', 'PermitRootLogin': 'yes', 'PasswordAuthentication': 'yes', 'PubkeyAuthentication': 'no', 'AuthenticationMethods': 'any'}
+{
+  "firewall_before": {
+    "tcp": [
+      80,
+      443,
+      52526
+    ],
+    "udp": [
+      59210
+    ],
+    "rules": [
+      {
+        "protocol": "tcp",
+        "port": "52526",
+        "family": 4,
+        "source": "192.168.254.0/24",
+        "interface": "ens18"
+      }
+    ],
+    "forward_policy": "ACCEPT"
+  },
+  "firewall_after": {
+    "tcp": [
+      22,
+      80,
+      443
+    ],
+    "udp": [
+      59210
+    ],
+    "rules": [
+      {
+        "protocol": "tcp",
+        "port": "52526",
+        "family": 4,
+        "source": "192.168.254.0/24",
+        "interface": "ens18"
+      }
+    ],
+    "forward_policy": "ACCEPT"
+  }
+}
+
+{'Port': '22', 'PermitRootLogin': 'yes', 'PasswordAuthentication': 'yes', 'PubkeyAuthentication': 'no', 'AuthenticationMethods': 'any'}
+{
+  "firewall_before": {
+    "tcp": [
+      22,
+      80,
+      443
+    ],
+    "udp": [
+      59210
+    ],
+    "rules": [
+      {
+        "protocol": "tcp",
+        "port": "52526",
+        "family": 4,
+        "source": "192.168.254.0/24",
+        "interface": "ens18"
+      }
+    ],
+    "forward_policy": "ACCEPT"
+  },
+  "firewall_after": {
+    "tcp": [
+      80,
+      443,
+      52526
+    ],
+    "udp": [
+      59210
+    ],
+    "rules": [
+      {
+        "protocol": "tcp",
+        "port": "52526",
+        "family": 4,
+        "source": "192.168.254.0/24",
+        "interface": "ens18"
+      }
+    ],
+    "forward_policy": "ACCEPT"
+  }
+}
+
+{'Port': '52526', 'PermitRootLogin': 'yes', 'PasswordAuthentication': 'yes', 'PubkeyAuthentication': 'no', 'AuthenticationMethods': 'any'}
+MENU VALIDATION: OK
+----------------------------------------------------------------
+DEBIAN MANAGEMENT TOOLS
+Version: 1.0.0-rc.8
+----------------------------------------------------------------
+
+SYSTEM
+ 1. deb-mag-status        System information
+ 2. deb-mag-check         System diagnostics
+ 3. hostname-setting      Change hostname
+ 4. language-setting      Change language
+ 5. swap-setting          Manage swap
+ 6. update-setting        System updates
+ 7. service-setting       Manage services
+ 8. time-setting          Date and time
+ 9. disk-status           Storage information
+10. log-setting           Manage logs
+
+NETWORK
+11. ipv4-setting          Configure IPv4
+12. ipv4-status           IPv4 status
+13. ipv6-setting          Configure IPv6
+14. ipv6-on               Enable IPv6
+15. ipv6-off              Disable IPv6
+16. ipv6-status           IPv6 status
+17. dns-setting           Configure DNS
+18. route-setting         Manage routes
+
+SECURITY
+19. ssh-setting           Configure SSH
+20. firewall-setting      Manage firewall
+21. users-setting         Manage users
+
+MANAGEMENT
+22. deb-mag-version       Version information
+23. deb-mag-restore       Restore configuration
+24. apt-setting           Manage repositories
+25. deb-mag-backup        Backup configuration
+
+DOCKER
+26. docker-install        Install Docker CE
+27. docker-setting        Configure Docker
+28. docker-status         Docker status
+29. docker-update         Update Docker CE
+30. docker-uninstall      Uninstall Docker CE
+
+----------------------------------------------------------------
+40. Menu Settings
+ 0. Exit
+----------------------------------------------------------------
+ShellCheck unavailable; builder will install and run it.
+RC.8 SOURCE TESTS: OK

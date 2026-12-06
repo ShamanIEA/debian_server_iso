@@ -1,0 +1,8 @@
+/usr/local/sbin/deb-mag/log/management.log {
+    size 10M
+    rotate 5
+    compress
+    missingok
+    notifempty
+    create 0600 root root
+}

@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -eu
+SCRIPT_PATH=$(readlink -f -- "${BASH_SOURCE[0]}")
+MAG_HOME=$(dirname -- "$(dirname -- "$SCRIPT_PATH")")
+exec /usr/bin/python3 "$MAG_HOME/mag_core.py" 'docker-update' "$@"

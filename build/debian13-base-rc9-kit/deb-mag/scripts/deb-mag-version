@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+
+set -uo pipefail
+
+SCRIPT_PATH="$(readlink -f "${BASH_SOURCE[0]}")"
+MAG_HOME="$(dirname "$(dirname "$SCRIPT_PATH")")"
+
+source "$MAG_HOME/common.sh"
+
+mag_load_menu || exit 1
+
+mag_line
+mag_info "DEBIAN MANAGEMENT TOOLS"
+mag_line
+
+printf '%-18s %s\n' "Version:" "$MAG_VERSION"
+printf '%-18s %s\n' "Architecture:" "$(uname -m)"
+printf '%-18s %s\n' "Install path:" "$MAG_HOME"
+printf '%-18s %s\n' "Configuration:" "$MAG_CONFIG"
+printf '%-18s %s\n' "Language:" "$MAG_LANG"
+
+mag_line
+

@@ -1,0 +1,5 @@
+RC.8 experimental — kernel deduplication, remove separate Xen PV installer,
+CD APT refresh candidate fix, offline CPU microcode installation, DHCP hostname fix.
+The normal installer kernel, initrd, all udebs and the signed custom repo are preserved.
+No changed password behavior or console mappings. No stage dashboard yet.
+Actual build and acceptance required before production.

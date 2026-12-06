@@ -1,0 +1,12 @@
+[Unit]
+Description=Debian Base one-time local console welcome
+ConditionPathExists=!/usr/local/sbin/deb-mag/log/firstboot.done
+After=network.target netfilter-persistent.service systemd-user-sessions.service
+Before=getty@tty1.service ssh.service ssh.socket
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/deb-mag/scripts/firstboot.sh
+StandardOutput=null
+TimeoutStartSec=45
+[Install]
+WantedBy=multi-user.target

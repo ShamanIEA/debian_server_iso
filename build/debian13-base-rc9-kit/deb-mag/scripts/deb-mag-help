@@ -1,0 +1,53 @@
+#!/usr/bin/env bash
+
+set -uo pipefail
+
+SCRIPT_PATH="$(readlink -f "${BASH_SOURCE[0]}")"
+MAG_HOME="$(dirname "$(dirname "$SCRIPT_PATH")")"
+
+source "$MAG_HOME/common.sh"
+
+case "${1:-}" in
+
+    --help|-h)
+        echo "Debian Management Tools"
+        echo
+        echo "Usage:"
+        echo "  deb-mag-help            Interactive menu"
+        echo "  deb-mag-help --list     Display menu"
+        echo "  deb-mag-help --validate Validate menu"
+        echo "  deb-mag-help --version  Show version"
+        exit 0
+        ;;
+
+    --version)
+        echo "$MAG_VERSION"
+        exit 0
+        ;;
+
+    --validate)
+        if mag_validate_menu; then
+            echo "MENU VALIDATION: OK"
+            exit 0
+        else
+            echo "MENU VALIDATION: FAILED"
+            exit 1
+        fi
+        ;;
+
+    --list)
+        mag_load_menu || exit 1
+        mag_render_menu
+        exit 0
+        ;;
+
+    "")
+        mag_main_menu
+        ;;
+
+    *)
+        echo "Unknown option: $1"
+        exit 1
+        ;;
+
+esac

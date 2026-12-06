@@ -1,0 +1,25 @@
+# Managed by deb-mag
+[Match]
+Type=ether
+Kind=!bridge veth vxlan macvlan ipvlan
+
+[Network]
+DHCP=ipv4
+IPv6AcceptRA=no
+LinkLocalAddressing=no
+LLMNR=no
+MulticastDNS=no
+
+[DHCPv4]
+UseDNS=no
+UseDomains=no
+UseHostname=no
+
+[DHCPv6]
+UseDNS=no
+UseDomains=no
+UseHostname=no
+
+[IPv6AcceptRA]
+UseDNS=no
+UseDomains=no
