@@ -1,0 +1,17 @@
+# Generated / local artifacts (keep checksum and sanitized manifests separately)
+*.iso
+*.iso.partial
+*.deb
+*.udeb
+repo-cache/
+logs/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+.gnupg/
+id_rsa
+id_ed25519
+*.partial
