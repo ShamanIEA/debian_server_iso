@@ -35,7 +35,7 @@ for cmd in xorriso python3 gpgv jq bash awk sha256sum md5sum; do
 done
 echo "[OK] Builder dependencies verified"
 
-cp /kit/patch_payload.py /work/patch_payload.py
+cp /kit/patch_payload.py /kit/test_patch.py /work/
 cat > /work/rebrand.py <<'PY'
 import ast, gzip, hashlib, os, re, shutil, stat, subprocess
 from pathlib import Path
@@ -223,6 +223,7 @@ def main():
         with contextlib.redirect_stdout(out): exec(compile(generator,'password-generator','exec'),{})
         require(re.fullmatch(r'[A-Za-z2-9]{5}-[!@#$%]{5}',out.getvalue().strip()) is not None,'Bad password format')
     print('[OK] Firewall defaults and password generator checked')
+    run('python3',WORK/'test_patch.py',mag/'mag_core.py','-v')
     run('bash',mag/'scripts/deb-mag-help','--validate')
     require(run('bash',mag/'scripts/deb-mag-help','--version',stdout=subprocess.PIPE).stdout.strip() == TITLE, 'Unexpected management version')
     checksums = STAGE/'md5sum.txt'; lines=[]; seen=set()
