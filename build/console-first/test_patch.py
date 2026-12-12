@@ -34,7 +34,7 @@ class ConsoleFirst(unittest.TestCase):
     def setUp(self):
         stack=contextlib.ExitStack()
         self.addCleanup(stack.close)
-        self.run=stack.enter_context(mock.patch.object(M,'run'))
+        self.command=stack.enter_context(mock.patch.object(M,'run'))
         self.verify=stack.enter_context(mock.patch.object(M,'verify_ssh_listener'))
         stack.enter_context(mock.patch.multiple(M,real_system=mock.DEFAULT,
             ask=mock.Mock(return_value='admin'),local_user=mock.Mock(return_value=types.SimpleNamespace(pw_gid=1000,pw_dir='/home/admin')),
@@ -56,35 +56,35 @@ class ConsoleFirst(unittest.TestCase):
 
     def test_enable(self):
         M.ssh_enable_service()
-        self.run.assert_any_call('systemctl','disable','--now','ssh.socket')
-        self.run.assert_any_call('systemctl','enable','--now','ssh.service')
+        self.command.assert_any_call('systemctl','disable','--now','ssh.socket')
+        self.command.assert_any_call('systemctl','enable','--now','ssh.service')
         self.verify.assert_called_once_with(52526)
 
     def test_firewall_required(self):
         M.load_fw.return_value={'tcp':[],'udp':[]}
         with self.assertRaises(M.MagError): M.ssh_enable_service()
-        self.run.assert_not_called()
+        self.command.assert_not_called()
 
     def test_key_required(self):
         M.good.return_value=False
         M.good.side_effect=None
         with self.assertRaises(M.MagError): M.ssh_enable_service()
-        self.run.assert_not_called()
+        self.command.assert_not_called()
 
     def test_root_ssh_denied(self):
         M.ssh_effective.return_value={**SAFE,'permitrootlogin':'yes'}
         with self.assertRaises(M.MagError): M.ssh_enable_service()
-        self.run.assert_not_called()
+        self.command.assert_not_called()
 
     def test_failed_listener_disables_service(self):
         self.verify.side_effect=M.MagError('no listener')
         with self.assertRaises(M.MagError): M.ssh_enable_service()
-        self.run.assert_any_call('systemctl','disable','--now','ssh.service')
+        self.command.assert_any_call('systemctl','disable','--now','ssh.service')
 
     def test_disable(self):
         M.ssh_disable_service()
-        self.run.assert_any_call('systemctl','disable','--now','ssh.socket')
-        self.run.assert_any_call('systemctl','disable','--now','ssh.service')
+        self.command.assert_any_call('systemctl','disable','--now','ssh.socket')
+        self.command.assert_any_call('systemctl','disable','--now','ssh.service')
 
     def test_inactive_port_change_does_not_start_or_open_ssh(self):
         with tempfile.TemporaryDirectory() as d:
@@ -101,7 +101,7 @@ class ConsoleFirst(unittest.TestCase):
                     apply_change=mock.Mock(side_effect=apply)):
                 M.ssh_apply({'port':'2222'})
             self.assertIn('Port 2222\n',config.read_text())
-            self.assertEqual([c.args for c in self.run.call_args_list],[('sshd','-t')])
+            self.assertEqual([c.args for c in self.command.call_args_list],[('sshd','-t')])
             self.verify.assert_not_called()
 
 if __name__=='__main__':
